@@ -273,6 +273,14 @@ footer a:hover {
     color: #FE9013 !important;
 }
 
+footer a:hover .github-icon {
+    fill: #FE9013 !important;
+}
+
+footer a:visited .github-icon {
+    fill: #B8870B !important;
+}
+
 .footer-enneagram {
     display: flex;
     align-items: center;
